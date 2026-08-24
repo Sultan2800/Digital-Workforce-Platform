@@ -1,0 +1,43 @@
+{
+  "baseline": "2.0",
+  "date": "2026-08-24",
+  "architecture_status": "defined",
+  "wave_0_status": "done",
+  "next_wave": "Wave 1 - Durable Core",
+  "local_verification": {
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "implemented": [
+    "digital employee contracts",
+    "action intent",
+    "execution consent",
+    "assurance kernel",
+    "capability-bounded delegation",
+    "digital labor control bus",
+    "typed agent events",
+    "secret references and redaction",
+    "declarative model catalog",
+    "workspace execution contracts",
+    "tamper-evident evidence chain"
+  ],
+  "not_yet_implemented": [
+    "PostgreSQL durable stores",
+    "Temporal workflows",
+    "real model adapters",
+    "tool registry and MCP runtime",
+    "connector SDK",
+    "browser/desktop/API/shell workers",
+    "customer Workspace Host daemon",
+    "authenticated remote control protocol",
+    "vault credential-injection proxy",
+    "policy DSL",
+    "canonical resource resolution security gate",
+    "network egress policy",
+    "memory engine",
+    "operator console",
+    "full replay UI",
+    "evaluation benchmarks"
+  ]
+}
